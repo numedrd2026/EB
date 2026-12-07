@@ -1,3 +1,18 @@
+# V0.17 · NUMED DERM (evento "Todo va a estar bien")
+- Look NUMED DERM: azul marino y champagne, logo NUMED DERM en bienvenida, encabezado, revelación, resultado, acceso, PDF, photo booth y muro.
+- WhatsApp del evento: +1 (829) 752-5479 (NUMED DERM).
+- Piel + nutrición: la pregunta 8 ahora pregunta agua, bebidas con azúcar, protector solar y cuidado diario de la piel; "comer por emoción" pasó a la pregunta de estrés. No cambian el cálculo.
+- Plan con consejos de piel (protector solar, rutina) junto a los de alimentación; datos curiosos de piel y nutrición.
+- Vitrina, celular y PDF invitan a una cita en NUMED DERM.
+
+# V0.16 · "Todo va a estar bien" más presente
+- Bienvenida: el titular ahora es "Descubre tu Edad Biológica. **Todo va a estar bien.**"
+- Revelación: empieza con "Respira. Todo va a estar bien." y termina con "Todo va a estar bien."
+- Resultado del participante: kicker "TODO VA A ESTAR BIEN" y mensaje "cada número es un punto de partida".
+- Plan: el titular es "<Nombre>, todo va a estar bien."
+- Photo booth "Mi edad": cuando la edad biológica sale mayor, el sello dice "Todo va a estar bien" (antes no salía sello).
+- Celular y PDF (encabezado, pie y "Tu próximo paso") con el lema.
+
 # NUMED Experience 360° — V0.15 · "Todo va a estar bien" (Casa de Teatro, 10 y 11 de diciembre)
 
 ## Novedades V0.15
