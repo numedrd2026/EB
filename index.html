@@ -4139,7 +4139,7 @@ function buildReport(hist){
   });
   y+=2;
   /* Frase del evento */
-  {const qt=RES==='good'?'Sigue así: estás bien.':'Todo va a estar bien.';
+  {const qt=RES==='good'?'Sigue así, que todo está bien.':'Todo va a estar bien.';
    const q=lines(RES==='good'?'Tus hábitos te están cuidando. Mantén lo que ya haces bien y suma un paso a la vez para seguir así.':'Cada número de hoy es un punto de partida, no una sentencia. Con pequeños cambios en tu plato, en el cuidado de tu piel y en tus hábitos, todo va a estar bien.',CW-30,9.2);
    const qh=12+q.length*lh(9.2);need(qh+4);fill(C.limeTint);doc.roundedRect(M,y,CW,qh,4,4,'F');fill(C.lime);doc.roundedRect(M,y,2.2,qh,1.1,1.1,'F');
    font(11,'bold',C.navy);doc.text(qt,M+9,y+7.5);font(9.2,'normal',C.ink);doc.text(q,M+9,y+13);y+=qh+7;}
