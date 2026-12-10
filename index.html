@@ -514,6 +514,8 @@ body[data-k-stage="4"] .k-result-return{display:flex;gap:12px;flex-wrap:wrap;mar
 .history-guide{margin-bottom:16px;border:1px solid var(--line);border-radius:16px;padding:14px 18px}
 .history-guide summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--accent);list-style:none}
 .history-guide summary span{float:right}
+.history-guide[open]>summary span{font-size:0}.history-guide[open]>summary span::after{content:'−';font-size:16px}
+.history-list{padding:16px 20px}.history-list>summary{font-size:15px}.history-list[open]>summary{margin-bottom:14px}
 .hist-legend-title{font-weight:700;margin:14px 0 10px}
 .hist-legend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 .hist-leg-item{display:flex;gap:10px;font-size:12px;color:var(--muted);line-height:1.5}
@@ -1540,6 +1542,7 @@ html.fx-tv *{will-change:auto!important}
             </div>
 
             </details>
+            <details class="history-guide history-list" id="history-list"><summary>Historial <span>+</span></summary>
             <div class="history-table-wrap">
                 <table id="history-table" class="htable">
                     <thead>
@@ -1562,6 +1565,7 @@ html.fx-tv *{will-change:auto!important}
                     <tbody></tbody>
                 </table>
             </div>
+            </details>
             <div class="btn-group" style="justify-content:flex-end; margin-top:16px;">
                 <button class="btn btn-outline" style="padding:8px 18px; font-size:12px;" onclick="loadFromSupabase()">↻ Actualizar historial</button><button class="btn btn-primary" style="padding:8px 18px; font-size:12px;" onclick="exportEvaluationsCSV()">Exportar CSV</button>
                 <span style="font-size:11px;color:#55637b">Historial protegido: sin borrado desde el quiosco.</span>
